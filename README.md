@@ -1,5 +1,7 @@
-# randomnumberanonymous.github.io
-math etc related stuff
+# Github Blog Site 
+
+randomnumberanonymous.github.io
+math related stuff
 
 # Local workflow
 
@@ -74,4 +76,15 @@ Bash
 `git checkout main`
 
 `git pull origin main`
+
+
+## How to add pages to blog
+
+This blog is constructed using the quarto framework.
+
+The workflow is:
+- Write the blog in Quarto mark down format(`.qmd`) files.
+- Add the link to the child `.qmd` file at the appropriate place of the parent `.qmd` file.
+- The `index.qmd` in the blog root folder is the master parent. Check the `index.qmd` file for `.qmd` file syntax.
+
  
